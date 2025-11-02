@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Backend Developer",
+    "subtitle": "Node.js & NestJS Specialist",
+    "description": "Crafting robust, scalable backend solutions with cutting-edge technologies",
+    "btnContact": "Get In Touch",
+    "btnProjects": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "card1Title": "Problem Solver",
+    "card1Desc": "I transform complex technical challenges into elegant, maintainable solutions",
+    "card2Title": "Performance Focused",
+    "card2Desc": "Optimizing code for speed, scalability, and efficiency is my passion",
+    "card3Title": "Always Learning",
+    "card3Desc": "Continuously exploring new technologies and best practices",
+    "description": "As a passionate backend developer specializing in Node.js and NestJS, I bring years of experience in building high-performance, scalable applications. My expertise spans from RESTful APIs to microservices architectures, database optimization to cloud deployment. I believe in writing clean, maintainable code that stands the test of time."
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "backend": "Backend",
+    "database": "Database",
+    "devops": "DevOps",
+    "security": "Security",
+    "tools": "Tools",
+    "architecture": "Architecture"
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress"
+    },
+    "viewProject": "View Project",
+    "project1Title": "E-Commerce Platform",
+    "project1Desc": "Scalable e-commerce backend with microservices architecture, real-time inventory, and payment integration",
+    "project2Title": "Real-Time Chat API",
+    "project2Desc": "High-performance chat system with WebSocket, message queuing, and real-time notifications",
+    "project3Title": "Analytics Dashboard Backend",
+    "project3Desc": "Data processing engine with real-time analytics, custom reporting, and visualization APIs"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's build something amazing together",
+    "email": "Email",
+    "phone": "Phone",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "instagram": "Instagram"
+  },
+  "footer": {
+    "text": "Made with ❤️ using React & Framer Motion"
+  }
+}
